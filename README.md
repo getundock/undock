@@ -1,6 +1,6 @@
 # Undock
 
-Stream your Windows PC to Android over a direct connection — no account, no cloud relay.
+Low-latency streaming from your PC — no account, no cloud relay.
 
 Undock is closed source. This repository hosts official binary releases and the public issue tracker; pull requests are not accepted here.
 
@@ -28,11 +28,11 @@ For audio, Undock captures system audio where available and can automatically ac
 - **Windows PC:** Windows 10 22H2 or Windows 11, x64. Administrator approval required for setup.
 - **GPU:** NVIDIA (NVENC with an SDK 13.0-compatible driver) or AMD Radeon (Adrenalin 25.1.1 or later with AMF 1.4.36+).
 - **Android:** Android 14 or later on ARM64 with hardware decoding for AV1 or HEVC. Virtual display HDR requires Windows 11 23H2 or later on the PC and an HDR10-capable display and decoder.
-- **Network:** Same local network, or any direct route such as your own VPN. Default local UDP ports on the PC: `47990` (control), `47991` (media), `47992` (LAN discovery).
+- **Network:** Local network, a public address, or your own VPN. Default local UDP ports on the PC: `47990` (control), `47991` (media), `47992` (LAN discovery).
 
 ## Privacy
 
-Undock has no accounts, analytics, telemetry collection, or ads. Video, audio, input, and control traffic stay directly between your paired devices. Optional camera access is used strictly on-device to scan the pairing QR code. Diagnostic logs stay local unless you explicitly export them.
+Undock has no accounts, analytics, telemetry collection, or ads. Video, audio, input, and control traffic stay between your paired devices, with no relay server. Optional camera access is used strictly on-device to scan the pairing QR code. Diagnostic logs stay local unless you explicitly export them.
 
 ## Reporting issues
 
