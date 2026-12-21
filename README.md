@@ -2,7 +2,7 @@
 
 **Low-latency game streaming**
 
-Play games straight from your desktop on your phone or tablet. Undock handles setup and tuning automatically to get the most out of your hardware.
+Play games straight from your desktop on your phone. Undock handles setup and tuning automatically to get the most out of your hardware.
 
 Website: [getundock.com](https://getundock.com) · Community: [Discord](https://discord.gg/JYhzqJ4SKr)
 
