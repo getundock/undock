@@ -6,7 +6,7 @@ body:
     attributes:
       value: |
         Please check existing [issues](https://github.com/getundock/undock/issues) before opening a new one.
-        Do not post security vulnerabilities here — use [private vulnerability reporting](https://github.com/getundock/undock/security/advisories/new).
+        For security vulnerabilities, use [private vulnerability reporting](https://github.com/getundock/undock/security/advisories/new).
 
   - type: dropdown
     id: area
@@ -30,86 +30,25 @@ body:
     id: description
     attributes:
       label: What happened?
-      description: A clear, concise description of the bug.
-    validations:
-      required: true
-
-  - type: textarea
-    id: steps
-    attributes:
-      label: Steps to reproduce
-      placeholder: |
-        1. Open Undock on Android
-        2. Tap Connect on ...
-        3. ...
-    validations:
-      required: true
-
-  - type: textarea
-    id: expected
-    attributes:
-      label: Expected behavior
-      description: What did you expect to happen instead?
-
-  - type: input
-    id: windows_version
-    attributes:
-      label: Undock Windows version
-      placeholder: e.g. 0.1.50
+      description: Describe the bug and how to trigger it.
     validations:
       required: true
 
   - type: input
-    id: android_version
+    id: version
     attributes:
-      label: Undock Android version
-      placeholder: e.g. 0.1.50
-    validations:
-      required: true
+      label: Undock version
+      placeholder: e.g. 0.1.55
 
   - type: input
-    id: pc_specs
+    id: devices
     attributes:
-      label: Windows OS, GPU, and driver version
-      placeholder: e.g. Windows 11 24H2, RTX 4070 (572.xx) or RX 7800 XT (Adrenalin 25.x.x)
-    validations:
-      required: true
-
-  - type: input
-    id: android_specs
-    attributes:
-      label: Android device and OS version
-      placeholder: e.g. Pixel 9 / Galaxy S25, Android 16
-    validations:
-      required: true
-
-  - type: dropdown
-    id: network
-    attributes:
-      label: Network setup
-      options:
-        - PC on Ethernet, phone on Wi-Fi (same LAN)
-        - Both on Wi-Fi (same LAN)
-        - VPN / remote connection
-        - Other
-    validations:
-      required: true
+      label: Windows and Android setup
+      placeholder: e.g. Windows 11, RTX 4070, Pixel 9 (Android 16)
 
   - type: textarea
     id: logs
     attributes:
-      label: Logs and diagnostics
-      description: |
-        Drag and drop exported log files here, or paste relevant output:
-        - **Windows:** Troubleshooting → Copy Diagnostics
-        - **Android:** Troubleshooting → Share Log (or Copy Log)
-        If the issue is visual, screenshots or a short screen recording help.
+      label: Diagnostics
+      description: Paste or drag-and-drop diagnostics from Troubleshooting.
       placeholder: Paste diagnostics or attach log files here...
-
-  - type: checkboxes
-    id: checks
-    attributes:
-      label: Before submitting
-      options:
-        - label: I removed any information I do not want public from my logs (such as local IPs, hostnames, or screenshots).
-          required: true
