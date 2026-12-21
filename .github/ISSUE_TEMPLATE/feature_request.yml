@@ -1,7 +1,12 @@
 name: Feature request
-description: Suggest an improvement or new capability.
+description: Suggest a new feature or improvement.
 labels: ["enhancement", "triage"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Check existing [issues](https://github.com/getundock/undock/issues) before opening a new request.
+
   - type: dropdown
     id: platform
     attributes:
@@ -10,6 +15,7 @@ body:
         - Windows
         - Android
         - Both
+        - Other
     validations:
       required: true
 

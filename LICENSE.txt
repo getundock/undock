@@ -4,43 +4,52 @@ Copyright (c) 2026 Undock. All rights reserved.
 
 1. License Grant
 Subject to the terms of this License, Undock grants you a personal,
-non-exclusive, non-transferable, non-sublicensable, revocable license to
-download, install, and run unmodified official binary releases of Undock
-("Software") free of charge solely for your own personal, non-commercial use on
-devices you own or control.
+non-exclusive, non-transferable, non-sublicensable license to download,
+install, and run unmodified official binary releases of Undock (including
+Undock Host for Windows and Undock for Android) that are published under this
+License ("Software"), free of charge, solely for your own personal,
+non-commercial use on devices you own or control.
 
-2. Restrictions
+2. Scope and Future Releases
+This License applies only to releases published under it. Releases already
+published under this License remain free for personal, non-commercial use in
+accordance with these terms. Future releases, updates, commercial use, or
+additional features may be offered under separate terms, including paid
+licenses or subscriptions. Undock has no obligation to provide updates, fixes,
+or ongoing support for earlier releases.
+
+3. Restrictions
 Except as expressly permitted by this License or by mandatory applicable law,
 you may not:
-- copy, redistribute, mirror, host, repackage, publish, sell, rent, lease,
-  lend, or sublicense the Software or any part of it;
+- copy (except as reasonably necessary for installation or personal backup on
+  devices you own or control), redistribute, mirror, host, repackage, publish,
+  sell, rent, lease, lend, or sublicense the Software or any part of it;
 - modify, adapt, translate, or create derivative works of the Software;
 - reverse engineer, decompile, disassemble, or otherwise attempt to derive the
   source code of the Software;
 - remove, alter, or obscure any copyright, trademark, license, or third-party
   notices included with the Software.
 
-3. Ownership
+4. Ownership
 The Software is licensed, not sold. Undock retains all right, title, and
 interest in and to the Software, including all intellectual property rights not
 expressly granted here.
 
-4. Third-Party Components
-The Software bundles or interacts with third-party software and drivers (such
-as MttVDD, ViGEmBus, NefCon, Microsoft Visual C++ Redistributable, Roboto, and
-open-source libraries). Those components are governed by their respective
-licenses, whose notices are distributed with the Software. Nothing in this
-License restricts your rights under any applicable open-source license for
-those components.
+5. Third-Party Components
+The Software includes or interacts with third-party software, drivers, fonts,
+and libraries. Each third-party component is governed by its own license.
+Applicable third-party notices are included with the Software. Nothing in this
+License restricts your rights under any applicable open-source or third-party
+license.
 
-5. Pre-Release Software & No Warranty
-Pre-release and beta versions may contain defects and may change before or
-after later releases. THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE",
-WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO
-THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE,
-AND NON-INFRINGEMENT.
+6. Pre-Release Software and No Warranty
+Pre-release and beta versions may contain defects, and features or behavior may
+change or be removed in later releases. THE SOFTWARE IS PROVIDED "AS IS" AND
+"AS AVAILABLE", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT
+NOT LIMITED TO THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
 
-6. Limitation of Liability
+7. Limitation of Liability
 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL UNDOCK OR
 ITS AUTHORS BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
 CONSEQUENTIAL DAMAGES, OR ANY LOSS OF DATA, PROFITS, REVENUE, OR USE, ARISING
@@ -50,7 +59,7 @@ LIABILITY, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
 Nothing in this License excludes or limits any warranty, liability, or consumer
 right that cannot lawfully be excluded or limited under applicable law.
 
-7. Termination
+8. Termination
 This License terminates automatically if you fail to comply with any of its
 terms. Upon termination, you must stop using and delete all copies of the
-Software.
+Software. Sections 4 through 8 survive termination.

@@ -5,8 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Please check existing [issues](https://github.com/getundock/undock/issues) before opening a new one.
-        For security vulnerabilities, use [private vulnerability reporting](https://github.com/getundock/undock/security/advisories/new).
+        Check existing [issues](https://github.com/getundock/undock/issues) before opening a new one. For security vulnerabilities, use [private vulnerability reporting](https://github.com/getundock/undock/security/advisories/new) instead.
 
   - type: dropdown
     id: area
@@ -16,7 +15,7 @@ body:
         - Streaming / video / HDR
         - Audio
         - Display mode / restore
-        - Windows installer / drivers
+        - Windows installer / service / drivers
         - Pairing / discovery / connection
         - Controller / keyboard / mouse / touch
         - Picture-in-picture / overlay
@@ -30,7 +29,7 @@ body:
     id: description
     attributes:
       label: What happened?
-      description: Describe the bug and how to trigger it.
+      description: Describe what happened and how to reproduce it.
     validations:
       required: true
 
@@ -38,17 +37,16 @@ body:
     id: version
     attributes:
       label: Undock version
-      placeholder: e.g. 0.1.55
+      placeholder: e.g. v0.1.55
 
   - type: input
     id: devices
     attributes:
       label: Windows and Android setup
-      placeholder: e.g. Windows 11, RTX 4070, Pixel 9 (Android 16)
+      placeholder: e.g. Windows 11 24H2, RTX 4070 (driver 570.xx), Pixel 9 (Android 16)
 
   - type: textarea
     id: logs
     attributes:
       label: Diagnostics
-      description: Paste or drag-and-drop diagnostics from Troubleshooting.
-      placeholder: Paste diagnostics or attach log files here...
+      description: Paste or attach diagnostics from Troubleshooting.
