@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="81" height="22" viewBox="0 0 81 22" color="#0969da">
+  <style>@media (prefers-color-scheme: dark) { svg { color: #4493f8; } }</style>
+  <g transform="translate(0 3) scale(.666667)" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3 4.5A1.5 1.5 0 0 1 4.5 3h7a2 2 0 0 1 1.42.59l8 8a1.8 1.8 0 0 1 0 2.54l-6.79 6.79a1.8 1.8 0 0 1-2.54 0l-8-8A2 2 0 0 1 3 11.5Z"/>
+    <circle cx="8" cy="8" r="1.55" fill="currentColor" stroke="none"/>
+  </g>
+  <text x="21" y="16" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16" fill="currentColor" textLength="59" lengthAdjust="spacingAndGlyphs">Releases</text>
+  <path stroke="currentColor" d="M21 20.5h59"/>
+</svg>

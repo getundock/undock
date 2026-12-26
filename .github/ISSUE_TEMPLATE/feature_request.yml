@@ -2,11 +2,6 @@ name: Feature request
 description: Suggest a new feature or improvement.
 labels: ["enhancement", "triage"]
 body:
-  - type: markdown
-    attributes:
-      value: |
-        Check existing [issues](https://github.com/getundock/undock/issues) before opening a new request.
-
   - type: dropdown
     id: platform
     attributes:
@@ -24,13 +19,5 @@ body:
     attributes:
       label: Problem or use case
       description: What are you trying to do, and what gets in the way today?
-    validations:
-      required: true
-
-  - type: textarea
-    id: proposal
-    attributes:
-      label: Proposed behavior
-      description: How would you like it to work?
     validations:
       required: true

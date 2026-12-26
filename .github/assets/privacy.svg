@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="70" height="22" viewBox="0 0 70 22" color="#0969da">
+  <style>@media (prefers-color-scheme: dark) { svg { color: #4493f8; } }</style>
+  <g transform="translate(0 3) scale(.666667)" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m12 2.5-7.5 3.3v5.6c0 4.8 3.2 9.1 7.5 10.6 4.3-1.5 7.5-5.8 7.5-10.6V5.8Z"/>
+    <path d="m9.2 12.2 1.9 1.9 3.8-4"/>
+  </g>
+  <text x="21" y="16" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16" fill="currentColor" textLength="48" lengthAdjust="spacingAndGlyphs">Privacy</text>
+  <path stroke="currentColor" d="M21 20.5h48"/>
+</svg>

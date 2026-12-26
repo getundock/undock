@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="79" height="22" viewBox="0 0 79 22" color="#0969da">
+  <style>@media (prefers-color-scheme: dark) { svg { color: #4493f8; } }</style>
+  <g transform="translate(0 3) scale(.666667)" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="9.9"/>
+    <ellipse cx="12" cy="12" rx="4.15" ry="9.9"/>
+    <path d="M2.1 12h19.8"/>
+  </g>
+  <text x="21" y="16" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16" fill="currentColor" textLength="57" lengthAdjust="spacingAndGlyphs">Website</text>
+  <path stroke="currentColor" d="M21 20.5h57"/>
+</svg>

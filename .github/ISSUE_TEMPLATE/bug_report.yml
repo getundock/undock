@@ -5,25 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Check existing [issues](https://github.com/getundock/undock/issues) before opening a new one. For security vulnerabilities, use [private vulnerability reporting](https://github.com/getundock/undock/security/advisories/new) instead.
-
-  - type: dropdown
-    id: area
-    attributes:
-      label: Area
-      options:
-        - Streaming / video / HDR
-        - Audio
-        - Display mode / restore
-        - Windows installer / service / drivers
-        - Pairing / discovery / connection
-        - Controller / keyboard / mouse / touch
-        - Picture-in-picture / overlay
-        - Windows app UI
-        - Android app UI
-        - Other
-    validations:
-      required: true
+        [Report security vulnerabilities privately](https://github.com/getundock/undock/security/advisories/new).
 
   - type: textarea
     id: description
@@ -37,7 +19,7 @@ body:
     id: version
     attributes:
       label: Undock version
-      placeholder: e.g. v0.1.55
+      placeholder: e.g. v0.2.0
 
   - type: input
     id: devices
@@ -48,5 +30,5 @@ body:
   - type: textarea
     id: logs
     attributes:
-      label: Diagnostics
-      description: Paste or attach diagnostics from Troubleshooting.
+      label: Logs
+      description: Attach a log file from **Troubleshooting**. On Android, use **Share Log**. On Windows, use **Copy Log** and save the contents to a text file.
