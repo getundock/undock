@@ -10,7 +10,7 @@ Do not open a public issue for a suspected security vulnerability.
 
 Report it privately through [GitHub Private Vulnerability Reporting](https://github.com/getundock/undock/security/advisories/new) and include:
 
-- Affected app (Undock Host for Windows, Windows installer, or Undock for Android) and version
+- Affected app (Undock for Windows, Windows installer, or Undock for Android) and version
 - OS and device details
 - Steps to reproduce or a proof of concept
 - Expected impact
