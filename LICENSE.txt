@@ -6,7 +6,7 @@ Copyright (c) 2026 Undock. All rights reserved.
 Subject to the terms of this License, Undock grants you a personal,
 non-exclusive, non-transferable, non-sublicensable license to download,
 install, and run unmodified official binary releases of Undock (including
-Undock Host for Windows and Undock for Android) that are published under this
+Undock for Windows and Undock for Android) that are published under this
 License ("Software"), free of charge, solely for your own personal,
 non-commercial use on devices you own or control.
 
