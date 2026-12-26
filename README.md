@@ -38,7 +38,7 @@ Installers, APKs, and `SHA256SUMS.txt` checksums are published on [Releases](htt
 
 | App | Platform | Requirements |
 | --- | --- | --- |
-| Undock Host | Windows (x64) | Windows 10 22H2 or later, NVIDIA (driver 570+) or AMD (Adrenalin 25.1.1+) |
+| Undock | Windows (x64) | Windows 10 22H2 or later, NVIDIA (driver 570+) or AMD (Adrenalin 25.1.1+) |
 | Undock | Android (ARM64) | Android 14 or later |
 
 HDR on a virtual display requires Windows 11 23H2 or later.
@@ -52,12 +52,12 @@ HDR on a virtual display requires Windows 11 23H2 or later.
 
 ## Setup
 
-1. Install Undock Host on your Windows desktop and Undock on your phone.
+1. Install Undock on your Windows desktop and your Android phone or tablet.
 2. Connect both devices to the same network, open My PCs on Android, and tap your desktop to start pairing on Windows.
 3. Scan the QR code or enter the pairing code, then tap Connect in My PCs.
 
 <details>
-<summary>What Undock Host installs on Windows</summary>
+<summary>What Undock installs on Windows</summary>
 
 Setup asks for administrator approval and installs a background service, a Windows Firewall rule, virtual display and gamepad drivers, and the Microsoft Visual C++ runtime if needed. When uninstalling, you can choose to remove saved settings, paired devices, and the bundled drivers.
 
@@ -66,7 +66,7 @@ Setup asks for administrator approval and installs a background service, a Windo
 <details>
 <summary>Playing away from home</summary>
 
-Undock connects directly between your devices with no relay server, so you can stream over a VPN such as WireGuard or Tailscale, or a public address. Without a VPN, forward UDP ports `47990` and `47991` to your desktop and add its address in Add PC.
+Undock connects directly between your devices with no relay server, so you can stream over a VPN such as Tailscale or WireGuard, or over a public IP address. Without a VPN, pair your devices on your home network first, forward UDP ports `47990` and `47991` to your desktop, then open **Connection Details** from your desktop’s menu in **My PCs** and add its public address under **Add IP or hostname**.
 
 </details>
 
