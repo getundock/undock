@@ -4,8 +4,8 @@
 </h1>
 
 <p align="center">
-  Play games straight from your desktop on your phone.<br>
-  Undock handles setup and tuning automatically to get the most out of your hardware.
+  Play games on your phone straight&nbsp;from&nbsp;your&nbsp;desktop.<br>
+  Undock automates setup and tuning to&nbsp;get&nbsp;the&nbsp;most&nbsp;out of your&nbsp;hardware.
 </p>
 
 <p align="center">
@@ -60,6 +60,13 @@ Get the Windows installer and Android APK from [getundock.com](https://getundock
 ## Frequently asked questions
 
 <details>
+<summary>Is Undock free?</summary>
+
+Undock is free for personal, non-commercial use with no account, ads, or subscriptions. See the [Undock license](LICENSE.txt) on GitHub for full terms.
+
+</details>
+
+<details>
 <summary>What games can I play?</summary>
 
 Undock streams your full Windows desktop, so games from any launcher and your desktop apps work out of the box.
@@ -76,7 +83,7 @@ Your desktop needs Windows 10 22H2 or later with NVIDIA driver 570+ or AMD Adren
 <details>
 <summary>Can I play away from home?</summary>
 
-Yes. Undock connects directly between your devices with no relay server. The easiest way is to use a VPN such as Tailscale or WireGuard on both devices. If your ISP provides a public IP address, you can instead forward UDP ports `47990` and `47991` on your router to your desktop. Pair on your home network first, then open **Connection Details** from your desktop’s menu in **My PCs** and add the VPN or public address under **Add IP or Hostname** if it isn’t already listed.
+Undock connects directly between your devices without a relay server, so playing away from home requires a VPN such as Tailscale or WireGuard on both devices, or forwarding UDP ports `47990` and `47991` on your router if your ISP provides a public IP address. Pair on your home network first, then open **Connection Details** from your desktop’s menu in **My PCs** and add the VPN or public address under **Add IP or Hostname** if it isn’t already listed.
 
 </details>
 
