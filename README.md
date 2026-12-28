@@ -53,7 +53,7 @@ Get the Windows installer and Android APK from [getundock.com](https://getundock
 
 1. **Install both apps**<br>Install **Undock** on your Windows desktop and on your Android phone or tablet.
 
-2. **Select your desktop**<br>On the same network, open **My PCs** on Android and tap your desktop to open pairing on Windows automatically.
+2. **Open pairing**<br>Tap your nearby desktop in **My PCs** to open pairing automatically, or select **Pair Device** on Windows and tap **Add PC** on Android.
 
 3. **Scan and play**<br>Scan the QR code or enter the pairing code, then tap **Connect** in **My PCs** whenever you want to play.
 
@@ -83,7 +83,7 @@ Your desktop needs Windows 10 22H2 or later with NVIDIA driver 570+ or AMD Adren
 <details>
 <summary>Can I play away from home?</summary>
 
-Undock connects directly between your devices without a relay server, so playing away from home requires a VPN such as Tailscale or WireGuard on both devices, or forwarding UDP ports `47990` and `47991` on your router if your ISP provides a public IP address. Pair on your home network first, then open **Connection Details** from your desktop’s menu in **My PCs** and add the VPN or public address under **Add IP or Hostname** if it isn’t already listed.
+Yes. While Undock is running on your desktop, your devices can pair and connect directly over the internet with no router setup. If a strict firewall or NAT blocks a direct connection, connect both devices to a VPN such as Tailscale or WireGuard, or forward UDP ports `47990` and `47991` on your router, and add the address under **Add IP or Hostname** in **Connection Details** if needed.
 
 </details>
 
